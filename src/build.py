@@ -34,11 +34,20 @@ LUGARES = {
     'las criollas': (-26.6200, -65.4200, 'Las Criollas', 'Argentina'),  # aprox. (CP 4122, Tucumán)
     'bolsón': (-41.9644, -71.5332, 'El Bolsón', 'Argentina'),
     'bolson': (-41.9644, -71.5332, 'El Bolsón', 'Argentina'),
+    # Santa Cruz ('laguna de los tres' va antes que 'fitz roy': hay fichas que nombran los dos)
+    'laguna de los tres': (-49.2789, -72.9842, 'Laguna de los Tres', 'Argentina'),
+    'fitz roy': (-49.2714, -73.0433, 'Fitz Roy', 'Argentina'),
+    'chaltén': (-49.3315, -72.8863, 'El Chaltén', 'Argentina'),
+    'chalten': (-49.3315, -72.8863, 'El Chaltén', 'Argentina'),
+    'viedma': (-49.5833, -72.5000, 'Lago Viedma', 'Argentina'),
+    'upsala': (-49.9833, -73.2833, 'Glaciar Upsala', 'Argentina'),
+    'spegazzini': (-50.2500, -73.3333, 'Glaciar Spegazzini', 'Argentina'),
+    'perito moreno': (-50.4957, -73.1376, 'Glaciar Perito Moreno', 'Argentina'),
 }
 REGION_TXT = {'Estados Unidos': 'California, EE.UU.', 'Argentina': 'Buenos Aires, Argentina'}
 # nombre de la zona en el mapa cuando se agrupan lugares (si no está, se usa REGION)
 MAP_REGION = {'mar del plata': 'Mar Argentino', 'chapadmalal': 'Mar Argentino'}
-REGION = {'obelisco': 'Buenos Aires', 'capital federal': 'Buenos Aires', 'caba': 'Buenos Aires', 'golden gate': 'California', 'san francisco': 'California', 'tigre': 'Buenos Aires', 'tafí': 'Tucumán', 'tafi': 'Tucumán', 'jardín botánico': 'Buenos Aires', 'jardin botanico': 'Buenos Aires', 'mar del plata': 'Buenos Aires', 'chapadmalal': 'Buenos Aires', 'las criollas': 'Tucumán', 'bolsón': 'Patagonia', 'bolson': 'Patagonia'}
+REGION = {'obelisco': 'Buenos Aires', 'capital federal': 'Buenos Aires', 'caba': 'Buenos Aires', 'golden gate': 'California', 'san francisco': 'California', 'tigre': 'Buenos Aires', 'tafí': 'Tucumán', 'tafi': 'Tucumán', 'jardín botánico': 'Buenos Aires', 'jardin botanico': 'Buenos Aires', 'mar del plata': 'Buenos Aires', 'chapadmalal': 'Buenos Aires', 'las criollas': 'Tucumán', 'bolsón': 'Patagonia', 'bolson': 'Patagonia', 'laguna de los tres': 'Patagonia', 'fitz roy': 'Patagonia', 'chaltén': 'Patagonia', 'chalten': 'Patagonia', 'viedma': 'Patagonia', 'upsala': 'Patagonia', 'spegazzini': 'Patagonia', 'perito moreno': 'Patagonia'}
 # Precios de venta publicados (redondeados a $500). Medidas en vertical.
 PRECIOS = {
     'print': [dict(w=20, h=30, pw=20, ph=30, p=15500), dict(w=30, h=40, pw=30, ph=40, p=31000), dict(w=40, h=60, pw=40, ph=60, p=62000)],
